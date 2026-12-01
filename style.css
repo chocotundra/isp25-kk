@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightblue;
+    overflow: hidden;
+}
+
+.sun {
+    width: 80px;
+    height: 80px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+    right: 100px;
+}
+
+.road {
+    width: 100%;
+    height: 120px;
+    background: gray;
+    position: absolute;
+    bottom: 0;
+}
+
+.car {
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    animation: drive 5s forwards;
+}
+
+.body {
+    width: 200px;
+    height: 45px;
+    background: red;
+    border-radius: 15px 20px 5px 5px;
+    position: absolute;
+    bottom: 15px;
+}
+
+.roof {
+    width: 110px;
+    height: 45px;
+    background: darkred;
+    border-radius: 50px 50px 0 0;
+    position: absolute;
+    bottom: 55px;
+    left: 40px;
+}
+
+.window {
+    width: 80px;
+    height: 30px;
+    background: lightblue;
+    border-radius: 30px 30px 0 0;
+    position: absolute;
+    bottom: 60px;
+    left: 55px;
+}
+
+.wheel {
+    width: 40px;
+    height: 40px;
+    background: black;
+    border: 7px solid white;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+}
+
+.wheel1 {
+    left: 25px;
+}
+
+.wheel2 {
+    right: 25px;
+}
+
+@keyframes drive {
+    from {
+        left: -200px;
+    }
+
+    to {
+        left: calc(100% - 250px);
+    }
+}
